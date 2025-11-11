@@ -5,18 +5,13 @@ The script handles data loading, model training, evaluation, and basic visualiza
 
 Visualizes:
 
-Train vs Test loss curve
+- Train vs Test loss curve
+- Train vs Test accuracy curve
+- Confusion matrix (via sklearn.metrics.confusion_matrix + seaborn heatmap)
+- A small grid of sample test images with: true label, predicted label, and predicted probability.
 
-Train vs Test accuracy curve
+Requirements:
 
-Confusion matrix (via sklearn.metrics.confusion_matrix + seaborn heatmap)
-
-A small grid of sample test images with: true label, predicted label, and predicted probability.
-
-Requirements
-
-Python 3.9+ (any recent 3.x is fine)
-
-torch, torchvision
-
-numpy, matplotlib, seaborn, scikit-learn
+- Python 3.9+ (any recent 3.x is fine)
+- torch, torchvision
+- numpy, matplotlib, seaborn, scikit-learn
